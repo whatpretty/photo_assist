@@ -1,0 +1,21 @@
+name: photo_assist
+description: "摄影助手 — 相册图片分析工具，含三分法构图辅助与纯 Dart 图像分析。"
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 从系统相册选取图片
+  image_picker: ^1.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true

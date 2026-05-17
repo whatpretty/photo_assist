@@ -1,0 +1,21 @@
+# Flutter 编译产物
+build/
+.dart_tool/
+.packages
+.pub/
+
+# IDE 配置文件
+.idea/
+.vscode/
+*.iml
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# Gradle 缓存
+android/.gradle/
+*.class
+*.jar
+*.apk
+*.aab
